@@ -7,7 +7,31 @@
 - 输出原始 CSV 数据和 JSON 测试报告
 - 计算基础指标：零偏均值、零偏标准差、峰峰值
 
-## 快速开始
+## 多久可以在电脑直接运行？
+
+- **Windows（首次）**：约 **3~5 分钟**（创建虚拟环境 + 安装依赖）
+- **Linux/macOS（首次）**：约 **3~5 分钟**
+- **再次运行**：通常 **10~30 秒**
+
+> 你现在就可以直接运行，按下面“一键启动”即可。
+
+## 一键启动
+
+### Windows
+
+双击 `run_fog_test.bat`，或在终端运行：
+
+```bat
+run_fog_test.bat
+```
+
+### Linux / macOS
+
+```bash
+./run_fog_test.sh
+```
+
+## 手动启动（可选）
 
 ```bash
 python3 fog_test_software.py --mode sim --duration 5 --sample-rate 20
@@ -23,7 +47,7 @@ python3 fog_test_software.py --mode sim --duration 5 --sample-rate 20
 若需要串口采集：
 
 ```bash
-pip install pyserial
+pip install -r requirements.txt
 python3 fog_test_software.py --mode serial --port COM3 --baudrate 115200 --duration 30 --sample-rate 100
 ```
 
