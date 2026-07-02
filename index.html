@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>贪吃蛇小游戏</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-labelledby="game-title">
+      <section class="hero">
+        <p class="eyebrow">Classic Arcade</p>
+        <h1 id="game-title">贪吃蛇小游戏</h1>
+        <p class="intro">使用方向键或 WASD 控制小蛇，吃掉发光的苹果并不断变长。撞墙或咬到自己就会结束游戏。</p>
+      </section>
+
+      <section class="scoreboard" aria-label="游戏分数">
+        <div class="score-card">
+          <span>当前分数</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="score-card">
+          <span>最高分</span>
+          <strong id="best-score">0</strong>
+        </div>
+        <div class="score-card status-card">
+          <span>状态</span>
+          <strong id="status">准备开始</strong>
+        </div>
+      </section>
+
+      <section class="game-panel">
+        <canvas id="game-board" width="480" height="480" aria-label="贪吃蛇游戏棋盘"></canvas>
+        <div class="controls">
+          <button id="start-button" type="button">开始游戏</button>
+          <button id="pause-button" type="button" disabled>暂停</button>
+          <button id="restart-button" type="button">重新开始</button>
+        </div>
+      </section>
+
+      <section class="mobile-controls" aria-label="触屏方向键">
+        <button class="direction" data-direction="up" aria-label="向上">▲</button>
+        <div>
+          <button class="direction" data-direction="left" aria-label="向左">◀</button>
+          <button class="direction" data-direction="down" aria-label="向下">▼</button>
+          <button class="direction" data-direction="right" aria-label="向右">▶</button>
+        </div>
+      </section>
+
+      <section class="tips">
+        <h2>玩法说明</h2>
+        <ul>
+          <li>键盘：方向键或 WASD 控制方向，空格键暂停/继续。</li>
+          <li>手机：点击屏幕下方方向按钮控制小蛇。</li>
+          <li>每吃到一个苹果得 10 分，速度会随着得分略微提升。</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
