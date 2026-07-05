@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autocad-bottle"
+version = "0.1.0"
+description = "Use pywin32 to drive AutoCAD 2026 and generate a 500 mL mineral water bottle DWG."
+requires-python = ">=3.10"
+dependencies = [
+    "pywin32>=306; platform_system == 'Windows'",
+]
+
+[project.scripts]
+make-bottle = "autocad_bottle.bottle:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
