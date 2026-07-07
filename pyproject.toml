@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autocad-bottle"
+version = "0.1.0"
+description = "Generate a 500mL mineral water bottle DWG in AutoCAD 2026 using Python COM Automation."
+readme = "README.md"
+requires-python = ">=3.14"
+license = { text = "MIT" }
+authors = [{ name = "AutoCAD Bottle Generator" }]
+dependencies = ["pywin32>=306; platform_system == 'Windows'"]
+
+[project.scripts]
+autocad-bottle = "autocad_bottle.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
